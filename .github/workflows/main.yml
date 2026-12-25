@@ -22,6 +22,10 @@ on:
         description: "Specifies whether the person is a student or not"
         required: true
         type: boolean
+      in_flowstate:
+        description: "Tells you if the person has entered flow state or not"
+        required: true
+        type: boolean
 jobs:
   MyFirstJob:
     name: runs my first job
