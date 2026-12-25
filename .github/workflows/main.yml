@@ -4,6 +4,24 @@ on:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      person_name:
+        description: "Is the name of the person"
+        required: true
+        type: string
+      person_age:
+        description: "Is the age of the person"
+        required: true
+        type: string
+      favorite_color:
+        description: "Is the favorite color of the person"
+        required: true
+        type: choice
+        options: [red, green, blue]
+      is_student:
+        description: "Specifies whether the person is a student or not"
+        required: true
+        type: boolean
 jobs:
   MyFirstJob:
     name: runs my first job
