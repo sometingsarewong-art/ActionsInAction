@@ -3,7 +3,7 @@ on:
   push:
     branches:
       - main
-    workflow_dispatch: true
+  workflow_dispatch:
 jobs:
   MyFirstJob:
     name: runs my first job
