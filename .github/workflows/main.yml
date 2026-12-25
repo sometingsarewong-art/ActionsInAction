@@ -47,4 +47,5 @@ jobs:
           The age of the person is ${{ inputs.person_age }} \n
           The favorite color of the person is ${{ inputs.favorite_color }} \n
           Is the person a student ${{ inputs.is_student }} \n
+          Is the person in flow_state ${{ inputs.in_flowstate }} \n
           "
