@@ -8,7 +8,7 @@ jobs:
   MySecondOtherJob:
     name: This is the second job in the other yaml workflow file
     runs-on: ubuntu-latest
-    needs: MyFirstOtherJob
+    needs: [MyFirstOtherJob, MyThirdOtherJob]
     steps:
       - name: j2s1
         run: |
