@@ -13,3 +13,6 @@ jobs:
     steps:
       - run: |
           echo "hello from the other flow file"
+      - run: |
+          echo "print('hello there')"
+        shell: python
