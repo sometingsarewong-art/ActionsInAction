@@ -26,3 +26,16 @@ jobs:
       - name: j1s3
         run: |
           echo "Third Hello there"
+  MyThirdOtherJob:
+    name: This is the third job in the other yaml workflow file
+    runs-on: ubuntu-latest
+    steps:
+      - name: j3s1
+        run: |
+          echo "First Hello there"
+      - name: j3s2
+        run: |
+          echo "Second Hello there"
+      - name: j3s3
+        run: |
+          echo "Third Hello there"
