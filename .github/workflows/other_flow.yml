@@ -11,6 +11,10 @@ jobs:
     name: This is the first job in the other yaml workflow file
     runs-on: ubuntu-latest
     steps:
+      - name: setting up python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: |
           echo "hello from the other flow file"
       - run: |
