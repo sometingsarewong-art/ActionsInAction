@@ -2,7 +2,7 @@ name: Some other flow
 on:
   push:
     branches:
-      - 'other/**'
+      - 'release/**'
     paths:
       - 'doc/**'
     workflow_dispatch:
