@@ -1,0 +1,28 @@
+name: Dependent flow
+on:
+  push:
+    branches:
+      - 'release/**'
+    workflow_dispatch:
+jobs:
+  MySecondOtherJob:
+    name: This is the second job in the other yaml workflow file
+    runs-on: ubuntu-latest
+    needs: MyFirstOtherJob
+    steps:
+      - name: j2s1
+        run: |
+          echo "Hello there from the second job's first step"
+  MyFirstOtherJob:
+    name: This is the first job in the other yaml workflow file
+    runs-on: ubuntu-latest
+    steps:
+      - name: j1s1
+        run: |
+          echo "First Hello there"
+      - name: j1s2
+        run: |
+          echo "Second Hello there"
+      - name: j1s3
+        run: |
+          echo "Third Hello there"
