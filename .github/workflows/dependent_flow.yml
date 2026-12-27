@@ -39,3 +39,10 @@ jobs:
       - name: j3s3
         run: |
           echo "Third Hello there"
+  MyFourthOtherJob:
+    name: A fourth job
+    runs-on: ubuntu-latest
+    needs: [MyFirstOtherJob]
+    steps:
+      - run: |
+          echo "Hello there from the fourth job's firt step"
