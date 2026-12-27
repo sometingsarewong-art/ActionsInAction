@@ -15,8 +15,12 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: checkout
+        uses: actions/checkout@v3.5.2
       - run: |
           echo "hello from the other flow file"
       - run: |
           print('hello there')
         shell: python
+      - name: run the python file
+        run: python doc/file.py
