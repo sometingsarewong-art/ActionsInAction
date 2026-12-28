@@ -2,12 +2,14 @@ name: Some other flow
 on:
   push:
     branches:
+      - 'main'
       - 'release/**'
     paths:
       - 'doc/**'
     workflow_dispatch:
 jobs:
   MyFirstOtherJob:
+    if: ${{ github.ref == 'refs/heads/main' }}
     name: This is the first job in the other yaml workflow file
     runs-on: ubuntu-latest
     steps:
